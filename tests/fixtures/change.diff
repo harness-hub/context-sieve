@@ -1,0 +1,22 @@
+diff --git a/src/main.rs b/src/main.rs
+index 1234567..89abcde 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -1,2 +1,6 @@
+-fn main() {
+-    println!("hello from context-sieve");
++fn main() {
++    println!("wire rank and pack workflows");
+ }
++
++// new CLI subcommands
++
+diff --git a/README.md b/README.md
+index 1111111..2222222 100644
+--- a/README.md
++++ b/README.md
+@@ -0,0 +1,4 @@
++# context-sieve
++
++Usage updates for rank, pack, bundle, and preflight.
++

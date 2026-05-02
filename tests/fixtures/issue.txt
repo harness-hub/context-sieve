@@ -1,0 +1,4 @@
+Title: ranking misses files touched by the patch
+
+The planner should prioritize src/main.rs and README.md when the issue mentions workflow wiring.
+Please ensure rank + pack + bundle + preflight all succeed using these inputs.
