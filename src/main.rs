@@ -1,11 +1,3 @@
-mod bundle;
-mod error;
-mod hooks;
-mod relevance;
-mod repo_signals;
-mod token_packing;
-mod types;
-
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::process;
@@ -14,13 +6,13 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use clap::{Args, Parser, Subcommand};
 use serde::Serialize;
 
-use crate::bundle::write_bundle;
-use crate::error::{AppError, Result};
-use crate::hooks::run_preflight;
-use crate::relevance::rank_files;
-use crate::repo_signals::apply_git_signals;
-use crate::token_packing::pack_ranked;
-use crate::types::{Bundle, PackResponse, RankResponse};
+use context_sieve::bundle::write_bundle;
+use context_sieve::error::{AppError, Result};
+use context_sieve::hooks::run_preflight;
+use context_sieve::relevance::rank_files;
+use context_sieve::repo_signals::apply_git_signals;
+use context_sieve::token_packing::pack_ranked;
+use context_sieve::types::{Bundle, PackResponse, RankResponse};
 
 #[derive(Debug, Parser)]
 #[command(name = "context-sieve")]
